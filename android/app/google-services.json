@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "73882869068",
+    "project_id": "massenger-porject",
+    "storage_bucket": "massenger-porject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73882869068:android:13999baeb35a301e2403e9",
+        "android_client_info": {
+          "package_name": "com.example.messenger_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "73882869068-pprrt219io4co7ht24b2sv9pm0r4k99a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNo5J3O9prku3E5-0Sn9__pEdbUOU1qvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "73882869068-pprrt219io4co7ht24b2sv9pm0r4k99a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
